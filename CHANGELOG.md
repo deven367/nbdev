@@ -2,6 +2,343 @@
 
 <!-- do not remove -->
 
+## 3.3.0
+
+### New Features
+
+- Refactor directive parsing into cell methods, add notebook-level metadata directives ([#1613](https://github.com/AnswerDotAI/nbdev/issues/1613))
+- Git diff driver, and structural repair ([#1613](https://github.com/AnswerDotAI/nbdev/issues/1613))
+- Mark releases as "Latest" only when releasing from the default branch ([#1611](https://github.com/AnswerDotAI/nbdev/issues/1611))
+
+
+## 3.2.2
+
+### New Features
+
+- Add maintenance release support: validate branch, check changelog base, and target pushed commit ([#1610](https://github.com/AnswerDotAI/nbdev/issues/1610))
+
+### Bugs Squashed
+
+- Fix generated changelog section spacing ([#1609](https://github.com/AnswerDotAI/nbdev/issues/1609))
+
+
+## 3.2.1
+
+### New Features
+
+- Add format-links, fix quarto nav regex, optimize `proc_nbs` file filtering, and add no-editor/yes flags to `release_gh` ([#1608](https://github.com/AnswerDotAI/nbdev/issues/1608))
+
+
+## 3.2.0
+
+### Breaking Changes
+
+- `clean_magics` now only strips configurable housekeeping line magics instead of all magics ([#1607](https://github.com/AnswerDotAI/nbdev/issues/1607))
+
+### New Features
+
+- Handle README.md output path differences across quarto versions ([#1606](https://github.com/AnswerDotAI/nbdev/issues/1606))
+
+
+## 3.1.0
+
+### New Features
+
+- Support ghapi v2 ([#1603](https://github.com/AnswerDotAI/nbdev/issues/1603))
+- Add owner/repo support, token param to changelog, and `no_changelog` flag to `release_gh` ([#1604](https://github.com/AnswerDotAI/nbdev/issues/1604))
+- Add `update_changelog` to make changelog generation idempotent by replacing existing version sections ([#1605](https://github.com/AnswerDotAI/nbdev/issues/1605))
+
+
+## 3.0.19
+
+### New Features
+
+- Resolve config from `path` in `nbdev_test` instead of using global config ([#1600](https://github.com/AnswerDotAI/nbdev/issues/1600))
+- Allow `nbdev_export` to run from outside project dir; properly restore `IN_TEST` env in `test_nb` ([#1599](https://github.com/AnswerDotAI/nbdev/issues/1599))
+
+### Bugs Squashed
+
+- Treat notebook text fields as strings instead of lists and match merge cells by content ([#1601](https://github.com/AnswerDotAI/nbdev/issues/1601))
+
+
+## 3.0.18
+
+### Bugs Squashed
+
+- Fix missing slash in doc URL ([#1598](https://github.com/AnswerDotAI/nbdev/issues/1598))
+
+
+## 3.0.17
+
+### New Features
+
+- feat: add docs URL to exported module docstrings ([#1593](https://github.com/AnswerDotAI/nbdev/pull/1593)), thanks to [@RensDimmendaal](https://github.com/RensDimmendaal)
+- Register faulthandler on SIGINT in nbdev-test for tracebacks on ctrl-c ([#1592](https://github.com/AnswerDotAI/nbdev/issues/1592))
+
+
+## 3.0.16
+
+### New Features
+
+- Md export cells to module docstring ([#1591](https://github.com/AnswerDotAI/nbdev/pull/1591)), thanks to [@RensDimmendaal](https://github.com/RensDimmendaal)
+
+
+## 3.0.15
+
+### New Features
+
+- Add `allowed_out_metadata_keys` support to `clean_nb` and fix nbdev-install-hooks command name ([#1588](https://github.com/AnswerDotAI/nbdev/issues/1588))
+
+
+## 3.0.14
+
+### New Features
+
+- Handle multiline module docstrings ([#1585](https://github.com/AnswerDotAI/nbdev/issues/1585))
+
+
+## 3.0.13
+
+- Update fastcore dep
+
+
+## 3.0.12
+
+### Bugs Squashed
+
+- Merge raw and markdown frontmatter instead of returning only the first found ([#1580](https://github.com/AnswerDotAI/nbdev/issues/1580))
+
+
+## 3.0.11
+
+### New Features
+
+- Flatten `showdoc_nm` results in `_def_names` to handle list returns ([#1579](https://github.com/AnswerDotAI/nbdev/issues/1579))
+- Add `nb_frontmatter` helper and save option to `nbdev_test` ([#1578](https://github.com/AnswerDotAI/nbdev/issues/1578))
+
+### Bugs Squashed
+
+- fix reference to nbdev cli cmds ([#1577](https://github.com/AnswerDotAI/nbdev/pull/1577)), thanks to [@RensDimmendaal](https://github.com/RensDimmendaal)
+
+
+## 3.0.10
+
+
+### Bugs Squashed
+
+- Use correct template
+
+
+## 3.0.9
+
+### New Features
+
+- Add verbose parameter to `test_nb` and nbdev-test for streaming cell output ([#1567](https://github.com/AnswerDotAI/nbdev/issues/1567))
+
+### Bugs Squashed
+
+- Fix `_has_nbdev` to detect empty [tool.nbdev] sections ([#1570](https://github.com/AnswerDotAI/nbdev/issues/1570))
+- Fix `watch-export` ([#1568](https://github.com/AnswerDotAI/nbdev/pull/1568)), thanks to [@curtis-allan](https://github.com/curtis-allan)
+
+
+## 3.0.8
+
+### New Features
+
+- Export processors extension system ([#1563](https://github.com/AnswerDotAI/nbdev/pull/1563)), thanks to [@jph00](https://github.com/jph00)
+
+
+## 3.0.7
+
+### Bugs Squashed
+
+- remove `cache_clear` ([#1561](https://github.com/AnswerDotAI/nbdev/issues/1561))
+
+
+## 3.0.5
+
+### New Features
+
+- Warn if settings.ini found ([#1560](https://github.com/AnswerDotAI/nbdev/issues/1560))
+
+
+## 3.0.1
+
+### Breaking Changes
+
+- nbdev 3: switch to pyproject.toml settings ([#1558](https://github.com/AnswerDotAI/nbdev/issues/1558))
+- Replace underscores with hyphens ([#1562](https://github.com/AnswerDotAI/nbdev/issues/1562))
+
+### New Features
+
+- Update GitHub workflow files to use nbdev3 workflows ([#1559](https://github.com/AnswerDotAI/nbdev/issues/1559))
+- Use forkserver for tests on MacOS ([#1557](https://github.com/AnswerDotAI/nbdev/pull/1557)), thanks to [@KeremTurgutlu](https://github.com/KeremTurgutlu)
+
+
+## 2.4.14
+
+### Bugs Squashed
+
+- Update to avoid fastcore version that was not compatible with py<312 ([#1556](https://github.com/AnswerDotAI/nbdev/issues/1556))
+
+
+## 2.4.13
+
+- Adds --quiet to build and --disable-progress-bar to twine upload when quiet=True
+
+
+## 2.4.12
+
+### New Features
+
+- Add `push_release` function for programmatic releases ([#1554](https://github.com/AnswerDotAI/nbdev/issues/1554))
+
+
+## 2.4.11
+
+### New Features
+
+- Bump `nbformat_minor` to 5 when adding cell IDs ([#1553](https://github.com/AnswerDotAI/nbdev/issues/1553))
+
+### Bugs Squashed
+
+- `nbdev_new` results in creation of template file with incorrect name ([#1551](https://github.com/AnswerDotAI/nbdev/issues/1551))
+
+
+## 2.4.10
+
+### Breaking Changes
+
+- Remove HTML renderer ([#1550](https://github.com/AnswerDotAI/nbdev/issues/1550))
+
+
+## 2.4.9
+
+### New Features
+
+- New `nbdev.diff` module
+- Use threads for `nbdev_release_gh` ([#1547](https://github.com/AnswerDotAI/nbdev/issues/1547))
+- Skip tmp nbs in `watch_export` ([#1541](https://github.com/AnswerDotAI/nbdev/issues/1541))
+
+
+## 2.4.7
+
+### New Features
+
+- Run `nbdev_export` at start of `watch_export` ([#1540](https://github.com/AnswerDotAI/nbdev/issues/1540))
+- Retry `watch_export` export if fails ([#1539](https://github.com/AnswerDotAI/nbdev/issues/1539))
+- Remove docments rendering now in fastcore ([#1536](https://github.com/AnswerDotAI/nbdev/issues/1536))
+- Allow `nbdev_clean` to accept multiple filenames or globs (#1480) ([#1488](https://github.com/AnswerDotAI/nbdev/pull/1488)), thanks to [@jbwhit](https://github.com/jbwhit)
+
+### Bugs Squashed
+
+
+## 2.4.6
+
+### New Features
+
+- check version before changelog ([#1535](https://github.com/AnswerDotAI/nbdev/pull/1535)), thanks to [@RensDimmendaal](https://github.com/RensDimmendaal)
+
+
+## 2.4.5
+
+### New Features
+
+- Ignore failures to get mod index ([#1528](https://github.com/AnswerDotAI/nbdev/issues/1528))
+- Keep tags ([#1527](https://github.com/AnswerDotAI/nbdev/issues/1527))
+
+
+## 2.4.4
+
+### Bugs Squashed
+
+- Support older pkg_resources ([#1525](https://github.com/AnswerDotAI/nbdev/issues/1525))
+
+
+## 2.4.3
+
+### New Features
+
+- Remove obsolete pkg_resources ([#1525](https://github.com/AnswerDotAI/nbdev/issues/1525))
+- Update package build process and add 'build' to requirements ([#1524](https://github.com/AnswerDotAI/nbdev/pull/1524)), thanks to [@RensDimmendaal](https://github.com/RensDimmendaal)
+
+
+## 2.4.2
+
+### Bugs Squashed
+
+- `lib_name` used incorrectly instead of `repo` and `lib_path` ([#1516](https://github.com/AnswerDotAI/nbdev/issues/1516))
+
+
+## 2.4.1
+
+### Breaking Changes
+
+- `update_pyproject` defaults to True, so existing custom pyproject files will be replaced or may cause an exception, unless `update_pyproject` config is set to False
+
+### New Features
+
+- New `update_pyproject` config option to auto-generate or update pyproject.toml ([#1515](https://github.com/AnswerDotAI/nbdev/issues/1515))
+
+
+## 2.3.37
+
+### New Features
+
+- Update fastcore dep to 1.8.0 for plum-dispatch ([#1508](https://github.com/AnswerDotAI/nbdev/issues/1508))
+
+
+## 2.3.36
+
+### New Features
+
+- Use plum dispatch ([#1507](https://github.com/AnswerDotAI/nbdev/pull/1507)), thanks to [@RensDimmendaal](https://github.com/RensDimmendaal)
+- auto-generate contribute.md from notebook ([#1497](https://github.com/AnswerDotAI/nbdev/pull/1497)), thanks to [@bclavie](https://github.com/bclavie)
+- Add exporting single notebook outside nbdev project ([#1489](https://github.com/AnswerDotAI/nbdev/pull/1489)), thanks to [@radekosmulski](https://github.com/radekosmulski)
+- add llms.txt ([#1485](https://github.com/AnswerDotAI/nbdev/pull/1485)), thanks to [@radekosmulski](https://github.com/radekosmulski)
+- Support for Quarto 1.6 `_brand.yml` ([#1484](https://github.com/AnswerDotAI/nbdev/pull/1484)), thanks to [@marcusinthesky](https://github.com/marcusinthesky)
+- Change symbols dict logic to prioritize builtins ([#1482](https://github.com/AnswerDotAI/nbdev/pull/1482)), thanks to [@ncoop57](https://github.com/ncoop57)
+- Update NbdevLookup to support import aliases and improve docstrings ([#1471](https://github.com/AnswerDotAI/nbdev/pull/1471)), thanks to [@ncoop57](https://github.com/ncoop57)
+- Html renderer improvements ([#1463](https://github.com/AnswerDotAI/nbdev/pull/1463)), thanks to [@Isaac-Flath](https://github.com/Isaac-Flath)
+- Watch export ([#1454](https://github.com/AnswerDotAI/nbdev/pull/1454)), thanks to [@Isaac-Flath](https://github.com/Isaac-Flath)
+
+### Bugs Squashed
+
+- New execnb required due to ipython 9 deprecation ([#1504](https://github.com/AnswerDotAI/nbdev/issues/1504))
+- fix: update workflow paths from fastai to answerdotai ([#1496](https://github.com/AnswerDotAI/nbdev/pull/1496)), thanks to [@n-e-w](https://github.com/n-e-w)
+- Fix llmctxissue ([#1491](https://github.com/AnswerDotAI/nbdev/pull/1491)), thanks to [@hamelsmu](https://github.com/hamelsmu)
+- Export on modified only bug fix ([#1456](https://github.com/AnswerDotAI/nbdev/pull/1456)), thanks to [@Isaac-Flath](https://github.com/Isaac-Flath)
+- Regex Syntax Warning Fix ([#1453](https://github.com/AnswerDotAI/nbdev/pull/1453)), thanks to [@Isaac-Flath](https://github.com/Isaac-Flath)
+
+
+## 2.3.34
+
+### New Features
+
+- Migrate index creation from nbdev-index ([#1478](https://github.com/AnswerDotAI/nbdev/pull/1478)), thanks to [@ncoop57](https://github.com/ncoop57)
+
+
+## 2.3.33
+
+### New Features
+
+- Improve error handling in `_build_lookup_table` entry points ([#1474](https://github.com/AnswerDotAI/nbdev/pull/1474)), thanks to [@ncoop57](https://github.com/ncoop57)
+
+
+## 2.3.32
+
+### New Features
+
+- Improve backtick regex matching for function names ([#1469](https://github.com/fastai/nbdev/pull/1469)), thanks to [@ncoop57](https://github.com/ncoop57)
+- make `nb_export` a cli [Enhancement] ([#1450](https://github.com/fastai/nbdev/pull/1450)), thanks to [@hamelsmu](https://github.com/hamelsmu)
+- Make `nbdev_export` work outside nbdev repos ([#799](https://github.com/fastai/nbdev/issues/799))
+
+### Bugs Squashed
+
+- Use `r` strings to avoid new Python SyntaxWarnings in regex ([#1452](https://github.com/fastai/nbdev/issues/1452))
+- Nested `lib_path` values break module -> notebook sync ([#1393](https://github.com/fastai/nbdev/issues/1393))
+
+
 ## 2.3.31
 
 ### New Features
@@ -233,7 +570,7 @@
 - fix exporting `patch_to` which is decorated with `staticmethod` ([#1100](https://github.com/fastai/nbdev/pull/1100)), thanks to [@seeM](https://github.com/seeM)
 - `show_doc` errors if a dependency in the `nbdev` group has a sub-dependency that isn't installed ([#1097](https://github.com/fastai/nbdev/issues/1097))
 - Running `nbdev_migrate` while upgrading removes nbdev2 compatible directives ([#1089](https://github.com/fastai/nbdev/issues/1089))
-- respect `#|hide` and `#|include: false` for showdoc ([#1079](https://github.com/fastai/nbdev/pull/1079)), thanks to [@hamelsmu](https://github.com/hamelsmu)
+- respect `#| hide` and `#| include: false` for showdoc ([#1079](https://github.com/fastai/nbdev/pull/1079)), thanks to [@hamelsmu](https://github.com/hamelsmu)
 - Export class to library but hide from documentation ([#1076](https://github.com/fastai/nbdev/issues/1076))
 - `nbdev_clean` removes widget state ([#1069](https://github.com/fastai/nbdev/issues/1069))
   - If widget state is present, it means the user had intentionally changed settings in their notebook editor.
@@ -387,7 +724,7 @@
 
 ### Bugs Squashed
 
-- Make sure `#|exec_doc` triggers an update even when there is no export or show_doc ([#906](https://github.com/fastai/nbdev/pull/906)), thanks to [@hamelsmu](https://github.com/hamelsmu)
+- Make sure `#| exec_doc` triggers an update even when there is no export or show_doc ([#906](https://github.com/fastai/nbdev/pull/906)), thanks to [@hamelsmu](https://github.com/hamelsmu)
 - allow nbdev directives to work with cell magic ([#905](https://github.com/fastai/nbdev/pull/905)), thanks to [@hamelsmu](https://github.com/hamelsmu)
 
 
@@ -466,7 +803,7 @@
 
 ### Bugs Squashed
 
-- #|exports directive does not show source code in the docs ([#822](https://github.com/fastai/nbdev/issues/822))
+- #| exports directive does not show source code in the docs ([#822](https://github.com/fastai/nbdev/issues/822))
 - nbdev commands fail when `doc_path` contains whitespace ([#813](https://github.com/fastai/nbdev/pull/813)), thanks to [@mone27](https://github.com/mone27)
 - `show_doc` html renderer is incorrectly formatted ([#808](https://github.com/fastai/nbdev/issues/808))
 - `show_doc` cell output is incorrectly styled ([#807](https://github.com/fastai/nbdev/issues/807))
@@ -489,7 +826,7 @@
 - `get_config` works without a settings file ([#768](https://github.com/fastai/nbdev/pull/768)), thanks to [@seeM](https://github.com/seeM)
 - add site url ([#767](https://github.com/fastai/nbdev/pull/767)), thanks to [@hamelsmu](https://github.com/hamelsmu)
 - add `show_src` to display rich source code ([#763](https://github.com/fastai/nbdev/pull/763)), thanks to [@seeM](https://github.com/seeM)
-- add support for `#|exports` ([#762](https://github.com/fastai/nbdev/issues/762))
+- add support for `#| exports` ([#762](https://github.com/fastai/nbdev/issues/762))
 - `nbdev_merge` prints info like `git merge` ([#753](https://github.com/fastai/nbdev/issues/753))
 - helpers to convert fp front matter to quarto front matter ([#750](https://github.com/fastai/nbdev/pull/750)), thanks to [@hamelsmu](https://github.com/hamelsmu)
 - Streamline default settings ([#747](https://github.com/fastai/nbdev/issues/747))

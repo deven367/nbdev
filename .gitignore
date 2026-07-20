@@ -1,3 +1,7 @@
+meta/
+dlgs/
+archived/
+SOLVEIT.ipynb
 _publish.yml
 _quarto.yml
 _proc/

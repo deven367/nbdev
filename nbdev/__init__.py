@@ -1,4 +1,4 @@
-__version__ = "2.3.32"
+__version__ = "3.3.1"
 
 from .doclinks import nbdev_export
 from .showdoc import show_doc
